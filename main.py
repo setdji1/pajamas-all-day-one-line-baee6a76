@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "I did get dressed, then I sat on the bed to put my socks on and it held me hostage until dinner — the pajamas are just what the negotiator left me."
+ENTRY = "I did get dressed, then sat on the bed to put my socks on and it held me hostage until dinner — the pajamas are just what the negotiator left me."
 
 
 def main() -> None:
